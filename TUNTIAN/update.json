@@ -1,0 +1,16 @@
+{
+  "name": "吞天魔功Pro Max",
+  "date": "2026-12-21",
+  "changelog": [
+    "自动检测更新源已切换到新仓库：https://github.com/rngfaker147/PokeCatch-plug-/tree/main/TUNTIAN（普通版读取 TUNTIAN/update.json，iOS 版读取 TUNTIAN/update-ios.json）",
+    "拉取更新清单时并行尝试 6 条线路（raw.githubusercontent / github.com raw / gcore / cdn / fastly / testingcf jsDelivr），全部指向新仓库 TUNTIAN 目录，并按版本号取最新清单",
+    "保留 v0.3.16 的跳过一切动画性能优化（去掉全局 body * 动画覆盖、共享 MessageChannel 等待调度、120ms 快速结算跳过、去掉整页 getAnimations 扫描）与地下通道防卡死修复、仓库「已超级进化」筛选",
+    "注意：请把普通版 update.json、iOS 版 update-ios.json 和两个 ZIP 一起上传到新仓库的 TUNTIAN 目录，否则检测更新会返回 404",
+    "普通版 v0.3.17（9.19MB）与 iOS 版 v0.4.9（9.24MB）同步重建；iOS 版继续适配 Orion"
+  ],
+  "page_url": "https://pokecatch-online.app/",
+  "version": "7.34.17",
+  "display_version": "0.3.17",
+  "download_url": "https://raw.githubusercontent.com/rngfaker147/PokeCatch-plug-/main/TUNTIAN/吞天魔功Pro Max-v0.3.17.zip",
+  "sha256": "e49d0c1b7f9a572b4f6cec1d1eedb699c4c98bf49efb8dedebf0fad452643dad"
+}
