@@ -1,0 +1,18 @@
+{
+  "name": "吞天魔功Pro Max",
+  "date": "2026-12-21",
+  "changelog": [
+    "修复手机端培育屋「培育屋监测」浮窗遮挡操作区导致寄放宝可梦被干扰/弹回的问题：窄屏下默认折叠并停靠右上角，仍可手动展开或拖动",
+    "闪光图鉴卡片右侧新增「+1」与「自定」按钮：可直接给对应宝可梦追加 1 只或自定义 1~999 只闪光，并同步写入电脑、dex.shiny 与 seenShiny",
+    "焚决子页说明文案改为「单个宝可梦添加请到闪光图鉴板块修改」",
+    "加固游戏左侧导航字体：清除异常缩小的 2 字标签 inline font-size，保持与原游戏一致的字号",
+    "战斗中光之惩戒音箱蟀立绘整体右移，避开左侧队伍栏遮挡；背包/详情卡中的光之惩戒立绘放大到当前 1.2 倍",
+    "保留新更新源（rngfaker147/PokeCatch-plug- 的 TUNTIAN 目录）、跳过一切动画性能优化与地下通道防卡死修复；iOS 版 v0.4.11 保持 Orion 适配（manifest 根目录首位且不压缩，权限 storage/tabs/alarms/scripting）；与普通版 v0.3.19 同步重建",
+    "iOS 版 v0.4.11（9.24MB）已用真实游戏页验证并通过 Chromium 加载检查"
+  ],
+  "page_url": "https://pokecatch-online.app/",
+  "version": "7.35.11",
+  "display_version": "0.4.11",
+  "download_url": "https://raw.githubusercontent.com/rngfaker147/PokeCatch-plug-/main/TUNTIAN/吞天魔功Pro Max-iOS版-v0.4.11.zip",
+  "sha256": "e774b847beb12bd3334287db264508a6dcc0b4d3c4ea1f786f483f053bc5b51e"
+}
