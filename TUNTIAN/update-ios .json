@@ -1,0 +1,14 @@
+{
+  "name": "吞天魔功Pro Max",
+  "date": "2026-12-23",
+  "changelog": [
+    "根据官方公告，新增 trade_me 本地请求拦截：页面脚本对任何 /rest/v1/rpc/trade_me 的 fetch / XHR 请求直接返回空规则，不再向服务器发送交易状态轮询",
+    "补齐页面钩子的原生 fetch 引用，确保拦截包装器对游戏自身请求稳定生效；自动交换等纯本地界面操作保留",
+    "普通版 v0.4.4 与 iOS / Orion 版 v0.5.4 同步更新；manifest.json 位于压缩包首位且不压缩"
+  ],
+  "page_url": "https://pokecatch-online.app/",
+  "version": "7.35.21",
+  "display_version": "0.5.4",
+  "download_url": "https://raw.githubusercontent.com/rngfaker147/PokeCatch-plug-/main/TUNTIAN/吞天魔功-ProMax-iOS-v0.5.4.zip",
+  "sha256": "58c49aa76443b1480b04db573d07e853b416822781fb2a6ecc6380a7fada1a4e"
+}
