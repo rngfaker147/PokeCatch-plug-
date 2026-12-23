@@ -1,0 +1,15 @@
+{
+  "name": "吞天魔功Pro Max",
+  "date": "2026-12-23",
+  "changelog": [
+    "删除设置页六个状态卡片（连接状态、最小化保活、最小化累计、WebSocket、自动刷新/重连、已守护）及旧弹窗对应状态栏",
+    "整组删除「保活与自愈」「页面自动化」：静音保活、最小化保持在线、反挂机活跃、防止电脑休眠、进游戏自动继续、沉浸通关模式、伤害统计面板、战斗属性提示、同家族跳转",
+    "相关底层代码、配置键、页面钩子、定时任务与独立模块 dex-jump.js 全部移除；老存档里的这些开关自动清理，存档同步与自动跳过演出保留",
+    "普通版 v0.4.3 与 iOS / Orion 版 v0.5.3 同步更新；manifest.json 位于压缩包首位且不压缩"
+  ],
+  "page_url": "https://pokecatch-online.app/",
+  "version": "7.35.20",
+  "display_version": "0.5.3",
+  "download_url": "https://raw.githubusercontent.com/rngfaker147/PokeCatch-plug-/main/TUNTIAN/吞天魔功-ProMax-iOS-v0.5.3.zip",
+  "sha256": "94a266aaefb23a379715f3138cf43f2463714641e0616be92810ea1f429db65d"
+}
