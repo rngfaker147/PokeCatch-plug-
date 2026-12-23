@@ -1,0 +1,15 @@
+{
+  "name": "吞天魔功Pro Max",
+  "date": "2026-12-23",
+  "changelog": [
+    "设置页「说明」改为按大版本展示更新功能，每条同时标注普通版与 iOS / Orion 版版本号，一眼区分两版",
+    "本次普通版 v0.3.24 与 iOS 版 v0.4.16 同步更新；保留存档同步卡片（立即同步 / 离线导入 / 下载存档 / 清除缓存）与更新显示修复",
+    "修复检测更新在旧缓存或远端清单较旧时显示旧版本号 / 旧说明的问题，当前版本不低于云端时统一显示当前版本",
+    "iOS 版保持 Orion 适配：manifest.json 位于压缩包首位且不压缩，文件名区分普通版与 iOS 版"
+  ],
+  "page_url": "https://pokecatch-online.app/",
+  "version": "7.34.24",
+  "display_version": "0.3.24",
+  "download_url": "https://raw.githubusercontent.com/rngfaker147/PokeCatch-plug-/main/TUNTIAN/吞天魔功Pro Max-v0.3.24.zip",
+  "sha256": "5c0dbaf67b70fff6aa67888bd8b857398b44619fffd6e1687b39a3bd7f379e24"
+}
