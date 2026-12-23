@@ -1,0 +1,15 @@
+{
+  "name": "吞天魔功Pro Max",
+  "date": "2026-12-23",
+  "changelog": [
+    "设置页新增「存档同步」卡片（位于保活与自愈上方）：移植全能助手 v3.3.0 的立即同步、离线导入 (.json)、下载存档、实时同步状态与清除缓存；直接只读当前游戏存档，不在后台轮询、不写回游戏存档，不增加游戏卡顿",
+    "离线导入会校验并解析存档 JSON，缓存仅保留训练家与数量等小体积信息；下载存档导出游戏完整原始 JSON 备份；清除缓存只清扩展缓存，不会删除游戏存档或插件设置",
+    "普通版 v0.3.23 与 Orion 适配 iOS 版 v0.4.15 同步更新，保留更新卡片版本缓存修复、更新页目录识别修复、好友/活动点击救回与跳过动画弹窗保护",
+    "iOS 版 v0.4.15 保持 Orion 适配（manifest 位于压缩包首位且不压缩，权限 storage/tabs/alarms/scripting），与普通版 v0.3.23 同步重建"
+  ],
+  "page_url": "https://pokecatch-online.app/",
+  "version": "7.35.15",
+  "display_version": "0.4.15",
+  "download_url": "https://raw.githubusercontent.com/rngfaker147/PokeCatch-plug-/main/TUNTIAN/吞天魔功-ProMax-iOS-v0.4.15.zip",
+  "sha256": "d484eba21e2eab92e07b3407fe8a928abb66b05a488af04623c5ac5a8f8e8bd4"
+}
