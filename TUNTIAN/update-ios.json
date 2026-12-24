@@ -1,0 +1,16 @@
+{
+  "name": "吞天魔功Pro Max",
+  "date": "2026-12-24",
+  "changelog": [
+    "工具页新增「游戏时间」图标与功能：对应训练家卡的「游戏时间」，可增加 +1h / +2h / +5h / +12h / +24h / +48h / +100h，或输入自定义小时数；立即写入当前存档并保存",
+    "修复「路闪 → 挂机设置 → 上方悬浮球」与「设置 → 面板位置与大小 → 收起后显示顶部进度条」重叠冲突：移除路闪里的上方悬浮球开关，顶部悬浮条是否显示只保留设置里的开关控制",
+    "每次安装、更新或覆盖导入后清空旧版本设置与旧备份，不再恢复或沿用旧版本配置；插件导入后仍默认关闭所有功能开关",
+    "同时包含上一版：稀有道具刷取勾选修复、postMessage target origin 报错修复、导入后默认所有功能开关关闭",
+    "普通版 v0.5.2 与 iOS / Orion 版 v0.6.2 同步更新"
+  ],
+  "page_url": "https://pokecatch-online.app/",
+  "version": "7.35.29",
+  "display_version": "0.6.2",
+  "download_url": "https://raw.githubusercontent.com/rngfaker147/PokeCatch-plug-/main/TUNTIAN/吞天魔功-ProMax-iOS-v0.6.2.zip",
+  "sha256": "6763ecf81e2d4855d9d0e6568b37310970056f70797237f882153411da3f518a"
+}
