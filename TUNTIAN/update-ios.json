@@ -1,0 +1,14 @@
+{
+  "name": "吞天魔功Pro Max",
+  "date": "2026-12-27",
+  "changelog": [
+    "卡片背面顶部新增红字提示「调整此页面数据需切换到空背包停止战斗；」",
+    "修复超级异色团体战（超级蒂安希等 8 只首领）无法测算各阶胜率 / 预测最强阵容并提示「当前阵容数据暂时无法模拟，请稍后重试」：模拟器现在会安全忽略队伍或仓库中未收录的插件专属物种，并自动兼容旧活动队伍超过 6 只的记录，全阶测算可正常完成",
+    "普通版 v0.5.8 与 iOS / Orion 版 v0.6.8 同步更新"
+  ],
+  "page_url": "https://pokecatch-online.app/",
+  "version": "7.35.33",
+  "display_version": "0.6.8",
+  "download_url": "https://raw.githubusercontent.com/rngfaker147/PokeCatch-plug-/main/TUNTIAN/吞天魔功-ProMax-iOS-v0.6.8.zip",
+  "sha256": "db52ea03a813034880998349fc7e95209272b37fdfd085eeab019fd8a55dca28"
+}
